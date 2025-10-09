@@ -79,6 +79,13 @@ git pull origin main
 - Integration of sender verification (DKIM/SPF) is required.
 - Training data should be enriched with grey area samples.
 - Threshold optimization should be performed.
+- Current use of token-level BERT embeddings can make the model overly sensitive 
+  to individual words, particularly in "grey area" emails. 
+  Future work could leverage **Sentence-BERT embeddings** or other sentence/paragraph-level 
+  representations to capture broader context.
+- Sensitivity to dramatic token changes could be mitigated by masking or augmenting 
+  critical words in the training data, forcing the model to rely on contextual cues 
+  rather than individual token shortcuts.
 
 ## License
 
