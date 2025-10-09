@@ -52,6 +52,13 @@ git pull origin main
 | Social Engineering | 63% - 88%      | Struggles with subtle social cues.    |
 | Grey Area Emails   | Low to Moderate| High uncertainty and misclassifications.|
 
+ **Gray Area Emails:** Model struggles with subtle social engineering emails. 
+  This is largely due to the small dataset and the use of BERT token-level embeddings. 
+  Each token contributes heavily to the classification, making the model overly sensitive 
+  to minor word changes. In other words, the model exhibits **shortcut learning**, 
+  performing well on classic phishing but less reliably on nuanced or ambiguous emails.
+
+
 ## Deployment
 
 - The model is deployed with a Gradio UI for a user-friendly interface.
